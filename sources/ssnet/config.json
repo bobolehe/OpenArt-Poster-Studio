@@ -1,0 +1,16 @@
+{
+  "site_base": "https://www.ss.net.tw",
+  "dbpedia_lookup": "https://lookup.dbpedia.org/api/search",
+  "user_agent": "OpenArtPosterStudio/1.0 (catalog and rights research)",
+  "request_timeout_seconds": 120,
+  "retry_attempts": 4,
+  "site_requests_per_second": 2.0,
+  "enrichment_requests_per_second": 3.0,
+  "workers": 4,
+  "cache_hours": 24,
+  "canada_public_domain_death_cutoff": 1971,
+  "minimum_match_confidence": 0.82,
+  "open_asset_match_threshold": 0.83,
+  "min_short_side_px": 1200,
+  "minimum_free_disk_gb": 10.0
+}

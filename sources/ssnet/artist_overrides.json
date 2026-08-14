@@ -1,0 +1,29 @@
+{
+  "110": {
+    "label": "Duccio di Buoninsegna",
+    "birth_year": 1250,
+    "death_year": 1319,
+    "description": "Sienese painter, circa 1250/1255 to 1318/1319.",
+    "source_name": "National Gallery of Art",
+    "source_url": "https://www.nga.gov/artists/1249-duccio-di-buoninsegna",
+    "external_id": "nga:1249"
+  },
+  "114": {
+    "label": "Cimabue",
+    "birth_year": 1240,
+    "death_year": 1302,
+    "description": "Florentine painter, documented in 1272 and died in 1302.",
+    "source_name": "The National Gallery, London",
+    "source_url": "https://www.nationalgallery.org.uk/artists/cimabue",
+    "external_id": "nationalgallery:cimabue"
+  },
+  "189": {
+    "label": "Giorgione",
+    "birth_year": 1473,
+    "death_year": 1510,
+    "description": "Venetian painter, circa 1473/1474 to 1510.",
+    "source_name": "The National Gallery, London",
+    "source_url": "https://www.nationalgallery.org.uk/artists/giorgione",
+    "external_id": "nationalgallery:giorgione"
+  }
+}

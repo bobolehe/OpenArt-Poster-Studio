@@ -1,0 +1,16 @@
+{
+  "api_base": "https://openaccess-api.clevelandart.org/api",
+  "user_agent": "CMAPosterStudio/1.0 (CC0 collection research)",
+  "request_timeout_seconds": 120,
+  "retry_attempts": 4,
+  "metadata_page_size": 1000,
+  "api_delay_seconds": 0.25,
+  "image_delay_seconds": 1.0,
+  "image_variant": "print",
+  "min_short_side_px": 1200,
+  "queue_batch_size": 20,
+  "queue_max_attempts": 5,
+  "full_refresh_days": 7,
+  "incremental_refresh_hours": 24,
+  "minimum_free_disk_gb": 10.0
+}

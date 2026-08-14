@@ -1,0 +1,16 @@
+{
+  "api_base": "https://api.artic.edu/api/v1",
+  "data_dump_url": "https://artic-api-data.s3.amazonaws.com/artic-api-data.tar.bz2",
+  "user_agent": "AICPosterStudio/1.0 (open-access catalog research)",
+  "request_timeout_seconds": 120,
+  "retry_attempts": 4,
+  "image_delay_seconds": 1.0,
+  "api_scrape_delay_seconds": 1.0,
+  "iiif_width_px": 1686,
+  "min_short_side_px": 1200,
+  "queue_batch_size": 20,
+  "queue_max_attempts": 5,
+  "dump_check_hours": 24,
+  "live_refresh_hours": 24,
+  "minimum_free_disk_gb": 10.0
+}

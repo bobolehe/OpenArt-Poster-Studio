@@ -1,0 +1,111 @@
+{
+  "host": "127.0.0.1",
+  "port": 8765,
+  "min_short_side_px": 1200,
+  "near_duplicate_hamming": 5,
+  "image_storage_path": "",
+  "image_storage_history": [],
+  "default_download_quantity": 10,
+  "minimum_free_disk_gb": 10.0,
+  "request_timeout_seconds": 120,
+  "retry_attempts": 4,
+  "amazon_browser_proxy": "http://127.0.0.1:3456",
+  "sources": [
+    {
+      "source_id": "met",
+      "label": "The Metropolitan Museum of Art",
+      "engine_path": "sources/met",
+      "database": "data/met_open_access.sqlite3",
+      "color": "#ef8354",
+      "enabled": true
+    },
+    {
+      "source_id": "artic",
+      "label": "Art Institute of Chicago",
+      "engine_path": "sources/artic",
+      "database": "data/artic_open_access.sqlite3",
+      "color": "#5d9cec",
+      "enabled": true
+    },
+    {
+      "source_id": "cma",
+      "label": "Cleveland Museum of Art",
+      "engine_path": "sources/cma",
+      "database": "data/cma_open_access.sqlite3",
+      "color": "#63c6a8",
+      "enabled": true
+    },
+    {
+      "source_id": "smithsonian",
+      "label": "Smithsonian Open Access",
+      "engine_path": "sources/smithsonian",
+      "database": "data/smithsonian_open_access.sqlite3",
+      "color": "#b28bea",
+      "enabled": true
+    },
+    {
+      "source_id": "nga",
+      "label": "National Gallery of Art Open Access",
+      "engine_path": "sources/nga",
+      "database": "data/nga_open_access.sqlite3",
+      "color": "#c96f64",
+      "enabled": true
+    },
+    {
+      "source_id": "loc",
+      "label": "Library of Congress Free to Use and Reuse",
+      "engine_path": "sources/loc",
+      "database": "data/loc_free_to_use.sqlite3",
+      "color": "#6f89b5",
+      "enabled": true
+    },
+    {
+      "source_id": "landsat",
+      "label": "USGS Landsat / Earth As Art",
+      "engine_path": "sources/landsat",
+      "database": "data/landsat_earth_as_art.sqlite3",
+      "color": "#5aa377",
+      "enabled": true
+    },
+    {
+      "source_id": "getty",
+      "label": "Getty Open Content",
+      "engine_path": "sources/getty",
+      "database": "data/getty_open_content.sqlite3",
+      "color": "#9b6b43",
+      "enabled": true
+    },
+    {
+      "source_id": "walters",
+      "label": "The Walters Art Museum Open Access",
+      "engine_path": "sources/walters",
+      "database": "data/walters_open_access.sqlite3",
+      "color": "#7b5aa6",
+      "enabled": true
+    },
+    {
+      "source_id": "rijksmuseum",
+      "label": "Rijksmuseum Open Data",
+      "engine_path": "sources/rijksmuseum",
+      "database": "data/rijksmuseum_open_access.sqlite3",
+      "color": "#2f7d76",
+      "enabled": true
+    },
+    {
+      "source_id": "wikimedia",
+      "label": "Wikimedia Commons CC0",
+      "engine_path": "sources/wikimedia",
+      "database": "data/wikimedia_commons_cc0.sqlite3",
+      "color": "#3366cc",
+      "enabled": true
+    },
+    {
+      "source_id": "ssnet",
+      "label": "SS.NET 名画档案（参考目录）",
+      "engine_path": "sources/ssnet",
+      "database": "data/ssnet_reference.sqlite3",
+      "color": "#d29b45",
+      "enabled": true
+    }
+  ]
+}

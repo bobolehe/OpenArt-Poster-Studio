@@ -1,0 +1,12 @@
+{
+  "dataset_base": "https://data.labs.loc.gov/free-to-use",
+  "dataset_page": "https://data.labs.loc.gov/free-to-use/",
+  "user_agent": "OpenArtPosterStudio/1.0 (Library of Congress open-data research)",
+  "request_timeout_seconds": 120,
+  "retry_attempts": 4,
+  "metadata_cache_hours": 168,
+  "min_short_side_px": 1200,
+  "queue_batch_size": 10,
+  "queue_max_attempts": 5,
+  "minimum_free_disk_gb": 10.0
+}

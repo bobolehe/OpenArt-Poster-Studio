@@ -1,0 +1,16 @@
+{
+  "bucket_base": "https://smithsonian-open-access.s3.us-west-2.amazonaws.com",
+  "metadata_prefix": "metadata/edan/",
+  "user_agent": "SmithsonianPosterStudio/1.0 (CC0 collection research)",
+  "request_timeout_seconds": 120,
+  "retry_attempts": 4,
+  "metadata_delay_seconds": 0.05,
+  "image_delay_seconds": 1.0,
+  "min_short_side_px": 1200,
+  "queue_batch_size": 20,
+  "queue_max_attempts": 5,
+  "manifest_refresh_hours": 24,
+  "minimum_free_disk_gb": 10.0,
+  "trial_metadata_limit": 600,
+  "trial_max_source_files": 32
+}

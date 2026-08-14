@@ -1,0 +1,30 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Runtime configuration and generated state
+/config.json
+data/
+output/
+sources/*/data/
+sources/*/output/
+*.sqlite3
+*.sqlite3-*
+*.db
+*.log
+
+# Downloaded/generated media and archives
+*.zip
+*.7z
+*.part
+*.tmp
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini

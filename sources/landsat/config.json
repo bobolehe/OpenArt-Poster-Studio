@@ -1,0 +1,13 @@
+{
+  "catalog_url": "https://eros.usgs.gov/media-gallery/media-gallery-search",
+  "public_domain_evidence": "https://www.usgs.gov/faqs/are-there-any-restrictions-use-or-redistribution-landsat-data",
+  "user_agent": "OpenArtPosterStudio/1.0 (USGS Earth As Art public-domain research)",
+  "request_timeout_seconds": 120,
+  "retry_attempts": 4,
+  "metadata_cache_hours": 168,
+  "metadata_workers": 4,
+  "min_short_side_px": 1200,
+  "queue_batch_size": 2,
+  "queue_max_attempts": 5,
+  "minimum_free_disk_gb": 10.0
+}

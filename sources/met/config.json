@@ -1,0 +1,28 @@
+{
+  "user_agent": "MetOpenAccessSync/1.0 (catalog research)",
+  "requests_per_second": 10.0,
+  "metadata_workers": 10,
+  "image_workers": 3,
+  "request_timeout_seconds": 120,
+  "retry_attempts": 4,
+  "incremental_overlap_days": 2,
+  "min_short_side_px": 1200,
+  "queue_batch_size": 200,
+  "queue_max_attempts": 5,
+  "full_id_reconcile_days": 30,
+  "minimum_free_disk_gb": 10.0,
+  "auto_priority_department_ids": [
+    11,
+    9,
+    19
+  ],
+  "bootstrap_queries": [
+    "landscape painting",
+    "botanical print",
+    "flowers painting",
+    "mountain landscape",
+    "birds print",
+    "astronomy print",
+    "map"
+  ]
+}
